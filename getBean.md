@@ -1,0 +1,1 @@
+PostProcessorRegistrationDelegate的invokeBeanFactoryPostProcessors-------------》AbstractApplicationContext的refresh() 中的prepareBeanFactory(beanFactory);AbstractApplicationContext的prepareBeanFactory(ConfigurableListableBeanFactory beanFactory)-------------->DefaultSingletonBeanRegistry========Object getSingleton(String beanName, ObjectFactory<?> singletonFactory)----
